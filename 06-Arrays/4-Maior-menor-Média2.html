@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Maior, menor e Média</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>Maior, Menor e Média:</h1>
+
+            <label for="quantidadeNumero">Digite a quantidade de números:</label>
+
+            <input type="number" id="quantidadeNumero">
+
+            <label for="numeroSelecionado">Digite os números selecionados:</label>
+
+            <input type="number" id="numeroSelecionado">
+
+
+            <button onclick="botao_click()">Armazenar</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        let numeros = [];
+
+        function botao_click() {
+
+            let quantNumero = parseInt(document.getElementById("quantidadeNumero").value);
+
+            let numerosSelecionados = parseInt(document.getElementById("numeroSelecionado").value);
+
+            if (numeros.length < quantNumero) { 
+
+                numeros.push(numerosSelecionados);
+
+                document.getElementById("numeroSelecionado").value = "";
+
+                document.getElementById("numeroSelecionado").focus();
+            }
+            if (numeros.length === quantNumero) { 
+
+
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>
