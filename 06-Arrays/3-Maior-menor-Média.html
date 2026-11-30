@@ -30,57 +30,57 @@
     </div>
 
     <script>
-
-        let numeros = [];
+        //Vetor, armazena os números selecionados.
+        let numeros = [];       
 
         function botao_click() {
-
+            //Pega a quantidade de números que vai ser armazenado no vetor.
             let quanNumeros = parseInt(document.getElementById("quantidadeNum").value);
-
+            //Pega os números selecionados.
             let numerosSelecionados = document.getElementById("numerosDigitados");
-
+            //Compara a quantidade de números que está no array com a quantidade digitada.
             if (numeros.length < quanNumeros) { 
-
+                //pega o valor dos números selecionados.
                 let numerosS = parseInt(numerosSelecionados.value);
-
+                //Se a quantidade que está no vetor for menor que a quantidade digitada adiciona o selecionado no vetor.
                 numeros.push(numerosS);
-
+                //Deixa o input em branco após digitar nele.
                 numerosSelecionados.value = "";
-
+                //volta o cursor do mouse automaticamente para o input após digitar nele.
                 numerosSelecionados.focus();
             }
-
+            // compara novamente o valor do vetor com a quantidade de números para ver se já encheu.
             if (numeros.length === quanNumeros) { 
+                //Se for igual, está cheio, já pode realizar as operações
+                let maiorNumero; //variável para maior número.
 
-                let maiorNumero;
+                let menorNumero; //variável para o menor número.
 
-                let menorNumero;
+                let soma = 0; //variável para soma.
 
-                let soma = 0;
-
-                let media;
-
+                let media; //variável para média.
+                //Aqui roda o for para verificar os números do array.
                 for (let i = 0; i < numeros.length; i++) { 
 
-                    let numero = numeros[i];
-
+                    let numero = numeros[i]; //A variável número recebe o valor armazenado no índice atual do vetor, a cada repetição do for.
+                    //Aqui compara para saber o maior número
                     if (maiorNumero === undefined || numero > maiorNumero) { 
                         maiorNumero = numero;
                     }
-
+                    //Aqui compara para saber o menor número
                     if (menorNumero === undefined || numero < menorNumero) { 
                         menorNumero = numero;
                     }
-
+                    //A instrução soma += numero acumula os valores do vetor. A cada volta o número atual é adicionado ao total da variável soma.
                     soma += numero;
                 }
-
+                //Aqui é feito o calculo da média
                 media = soma / numeros.length;
-
+                //Aqui retorna o resultado das operações.
                 alert("O maior número é " + maiorNumero + ". O menor número é " + menorNumero + ". A média é " + media);
-
+                //Aqui volta para o estado inicial após finalizar o ciclo do programa.
                 numeros = [];
-
+                //Aqui retorna em branco o input.
                 document.getElementById("quantidadeNum").value = "";
             }
 
