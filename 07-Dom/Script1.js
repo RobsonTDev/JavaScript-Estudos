@@ -215,3 +215,36 @@ while (contador <= 10) {
     contador++;
 }
 alert("A soma dos números pares encontrados é: " + soma);
+
+let contador = 1;
+
+do {
+    console.log(contador);
+    contador++;
+} while (contador <= 5);
+console.log("Fim do loop!");
+
+let senha;
+
+do {
+    senha = prompt("Digite sua senha: ");
+} while (senha !== "1234");
+if (senha === "1234") {
+    console.log("Acesso permitido!");
+}
+
+
+let senha;
+
+do {
+    senha = prompt("Digite sua senha: ");
+} while (senha !== "1234");
+console.log("Acesso permitido");
+
+
+let idade;
+
+do {
+    idade = parseInt(prompt("Digite sua idade: "));
+} while (idade !== 35);
+console.log("Idade correta!");
