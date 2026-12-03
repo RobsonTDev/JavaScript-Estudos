@@ -279,3 +279,28 @@ for (let i = 1; i <= 20; i++) {
 }
 console.log(somaPares);
 
+
+
+let pares = [];
+
+let impares = [];
+
+let somaPares = 0;
+
+let somaImpares = 0;
+
+for (let i = 1; i <= 30; i++) {
+
+    if (i % 2 === 0) {
+        pares.push(i);
+        somaPares += i;
+    } else {
+        impares.push(i);
+        somaImpares += i;
+    }
+}
+console.log("A quantidade de números pares encontrados é: " + pares.length + " E a soma dos números pares é: " + somaPares);
+console.log("A quantidade de números ímpares encontrados é: " + impares.length + " E a soma dos números ímpares é: " + somaImpares);
+
+    
+
