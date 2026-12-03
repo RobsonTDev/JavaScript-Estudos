@@ -248,3 +248,34 @@ do {
     idade = parseInt(prompt("Digite sua idade: "));
 } while (idade !== 35);
 console.log("Idade correta!");
+
+
+for (let i = 1; i <= 10; i++) {
+
+    console.log(i);
+}
+
+
+for (let i = 10; i >= 0; i--) {
+    console.log(i);
+}
+
+let soma = 0;
+
+for (let i = 1; i <= 10; i++) {
+
+    soma += i;
+
+} console.log(soma);
+
+
+let somaPares = 0;
+
+for (let i = 1; i <= 20; i++) {
+
+    if (i % 2 === 0) {
+        somaPares += i;
+    }
+}
+console.log(somaPares);
+
