@@ -180,3 +180,44 @@ if (php) {
     console.log("PHP foi adicionado à lista de linguagens.");
 }
 console.log("Lista de linguagens é: " + linguagens + " A quantidade de elementos é: " + linguagens.length);
+
+let jogos = ["Dark Souls", "Elden Ring", "Sekiro", "Bloodborne"];
+
+let posicao = jogos.indexOf("Sekiro");
+
+if (posicao !== -1) {
+    console.log("O jogo Sekiro está na posição: " + posicao);
+} else {
+    console.log("O jogo Sekiro não está na lista de jogos.")
+}
+
+let tecnologias = ["HTML", "CSS", "JavaScript", "Python", "Java"];
+
+let python = tecnologias.indexOf("Python");
+
+if (python !== -1) {
+
+    tecnologias.splice(python, 1);
+} else {
+    console.log("Python não está na lista de tecnologias.");
+}
+console.log("A lista de tecnologias é: " + tecnologias);
+
+let tecnologias = ["HTML", "CSS", "JavaScript", "Python"];
+
+let nodejs = tecnologias.indexOf("Node.js");
+
+let css = tecnologias.indexOf("CSS");
+
+if (nodejs !== -1) {
+    console.log("Node.js está na lista de tecnologias.");
+} else {
+    tecnologias.push("Node.js");
+    console.log("Node.js foi adicionado à lista de tecnologias.");
+}
+
+if (css !== -1) {
+    tecnologias.splice(css, 1, "React");
+    console.log("CSS foi substituído por React na lista de tecnologias.");
+}
+console.log("A lista de tecnologias é: " + tecnologias + " A quantidade de elementos é: " + tecnologias.length);
