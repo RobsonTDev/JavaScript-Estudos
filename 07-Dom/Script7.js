@@ -20,8 +20,7 @@ for (let i = 0; i < temperaturas.length; i++) {
     if (temperaturas[i] >= 30) {
         quantDiasSuperior30++;
         tempIguaisOuMaiores30.push(temperaturas[i]);
-    }
-    if (temperaturas[i] < 30) {
+    } else {
         quantDiasMenos30++;
     }
     if (temperaturas[i] > maiorTemperatura) {
@@ -38,6 +37,6 @@ console.log(quantDiasSuperior30 + " Dias tiveram temperaturas igual ou superior 
 console.log(quantDiasMenos30 + " Dias tiveram temperaturas inferior a 30 °C.");
 console.log("A maior temperatura registrade foi: " + maiorTemperatura);
 console.log("A menor temperatura registrada foi: " + menorTemperatura);
-console.log("A média de temperatura durante os 12 dias foi: " + media);
+console.log("A média de temperatura durante os 12 dias foi: " + media.toFixed(2));
 console.log("O registro de todas as temperaturas iguais ou maiores que 30 foram: " + tempIguaisOuMaiores30.join(", "));
 
