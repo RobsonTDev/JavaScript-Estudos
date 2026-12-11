@@ -55,6 +55,12 @@
                     }
                 }
                 alert("Todos os números digitados foram: " + numero.join(", ") + " E somente os negativos foram: " + numerosNegativos.join(", "));
+
+                numero = [];
+                numerosNegativos = [];
+                document.getElementById("qtdNumero").value = "";
+                document.getElementById("numerosSelecionados").value = "";
+
             }
         }
 
