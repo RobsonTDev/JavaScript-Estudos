@@ -26,4 +26,36 @@ if (contaAtiva) {
 }
 
 
+let produtos = ["Arroz", "Feijão", "Macarrão"];
+
+produtos.push("Café");
+
+produtos.push("Açúcar");
+
+produtos.pop();
+
+console.log(produtos);
+console.log(produtos.length);
+
+
+let fila = ["Carlos", "Mariana", "Roberto", "Ana"];
+
+fila.shift();
+
+fila.unshift("João");
+
+fila.shift();
+
+console.log(fila);
+console.log(fila.length);
+
+let linguagens = ["JavaScript", "Python", "Java", "C++", "PHP"];
+
+linguagens.splice(2, 1);
+linguagens.splice(2, 1, "C#");
+
+linguagens.push("TypeScript");
+console.log(linguagens);
+console.log(linguagens.length);
+
 
