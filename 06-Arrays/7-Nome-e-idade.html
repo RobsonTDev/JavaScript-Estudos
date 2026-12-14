@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Nome e Idade</title>
+    <meta name="robots" content="noindex,nofollow">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+            <h1>Nome e Idade</h1>
+
+            <label for="qtdPessoas">Digite a quantidade de pessoas:</label>
+
+            <input type="number" id="qtdPessoas">
+
+            <label for="nomePessoas">Digite os nomes das pessoas:</label>
+
+            <input type="text" id="nomePessoas">
+
+            <label for="idadePessoas">Digite a idade das pessoas:</label>
+
+            <input type="number" id="idadePessoas">
+
+
+            <button onclick="botao_click()">Armazenar</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        let nomePessoasArmazenadas = [];
+
+        let idadePessoasArmazenadas = [];
+
+        function botao_click() {
+
+            let quantidadePessoas = Number(document.getElementById("qtdPessoas").value);
+
+            let nomePessoas = document.getElementById("nomePessoas").value;
+
+            let idadePessoas = Number(document.getElementById("idadePessoas").value);
+
+            let maiorIdade = nomePessoasArmazenadas[0];
+
+            if (nomePessoasArmazenadas.length < quantidadePessoas) { 
+                nomePessoasArmazenadas.push(nomePessoas);
+                idadePessoasArmazenadas.push(idadePessoas);
+            }
+            if (nomePessoasArmazenadas.length === quantidadePessoas) { 
+
+                for (let i = 0; i < idadePessoasArmazenadas.length; i++) { 
+
+                    if (idadePessoasArmazenadas[i] > maiorIdade) { 
+                        maiorIdade = nomePessoasArmazenadas[i];
+                    }
+                }
+                alert("A pessoa mais velha é: " + maiorIdade);
+            }
+           
+
+        }
+
+    </script>
+
+</body>
+</html>
