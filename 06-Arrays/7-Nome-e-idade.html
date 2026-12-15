@@ -46,26 +46,36 @@
 
             let idadePessoas = Number(document.getElementById("idadePessoas").value);
 
-            let maiorIdade = nomePessoasArmazenadas[0];
+            let maiorIdade = idadePessoasArmazenadas[0];
+            
+            let nomeMaisVelho = nomePessoasArmazenadas[0];
 
             if (nomePessoasArmazenadas.length < quantidadePessoas) { 
                 nomePessoasArmazenadas.push(nomePessoas);
                 idadePessoasArmazenadas.push(idadePessoas);
+
+                document.getElementById("nomePessoas").value = "";
+                document.getElementById("idadePessoas").value = "";
+                document.getElementById("nomePessoas").focus();
             }
             if (nomePessoasArmazenadas.length === quantidadePessoas) { 
 
                 for (let i = 0; i < idadePessoasArmazenadas.length; i++) { 
 
                     if (idadePessoasArmazenadas[i] > maiorIdade) { 
-                        maiorIdade = nomePessoasArmazenadas[i];
+                        maiorIdade = idadePessoasArmazenadas[i];
+                        nomeMaisVelho = nomePessoasArmazenadas[i];
                     }
                 }
-                alert("A pessoa mais velha é: " + maiorIdade);
+                alert("A pessoa mais velha é: " + nomeMaisVelho + " com " + maiorIdade + " anos!");
+                nomePessoasArmazenadas = [];
+                idadePessoasArmazenadas = [];
+                document.getElementById("qtdPessoas").value = "";
+                document.getElementById("nomePessoas").value = "";
+                document.getElementById("idadePessoas").value = "";
             }
-           
-
+                      
         }
-
     </script>
 
 </body>
