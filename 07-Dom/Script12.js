@@ -48,3 +48,18 @@ if (cafeLista !== -1) {
 }
 console.log(produtos);
 console.log(estoque);
+
+
+let produtos = ["Arroz", "Feijão", "Macarrão", "Café", "Açúcar"];
+
+let estoque = [20, 15, 0, 8, 12];
+
+let produtosEsgotados = []; 
+
+for (let i = 0; i < produtos.length; i++) {
+
+    if (estoque[i] === 0) {
+        produtosEsgotados.push(produtos[i]);
+    }
+}
+console.log("Os produtos esgotados são: " + produtosEsgotados);
