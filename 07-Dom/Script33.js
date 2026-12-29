@@ -7,19 +7,17 @@ const desconto = function (percentualDesconto) {
 
     if (somaProdutos > 500) {
         let valorComDesconto = somaProdutos - (somaProdutos * percentualDesconto) / 100;
-
-        console.log(`Você ganhou um desconto de ${percentualDesconto}% valor final com desconto: ${valorComDesconto}`);
-
-        if (somaProdutos >= 400) {
-            console.log(`Parabéns você gastou mais de 400 reais em nossa loja. valor gasto: ${somaProdutos}`);
-
-        }
+        console.log(`Você ganhou um desconto de ${percentualDesconto}%. Valor final com desconto: ${valorComDesconto}`);
     } else {
-        console.log(`O valor não atingiu o mínimo necessário para receber desconto. valor: ${somaProdutos.toFixed(2)}`);
+        console.log(`Você não atingiu o valor necessário para conseguir o desconto. valor total: ${somaProdutos}`);
     }
-        return valorComDesconto;
+    if (somaProdutos >= 400) {
+        console.log(`Sua compra atingiu 400 reais. Agradecemos a preferência. O valor total dos produtos sem desconto é: ${somaProdutos}`);
+    }
 }
 desconto(15);
+
+  
 
         
 
