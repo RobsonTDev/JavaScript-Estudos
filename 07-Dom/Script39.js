@@ -1,23 +1,15 @@
 // JavaScript source code
-
-
 function contarVogais(texto) {
     texto = texto.toLowerCase();
     let quantVogais = 0;
+    const vogais = "aeiouáéíóúâêîôûãõàèìòù"
 
     for (let i = 0; i < texto.length; i++) {
-        if (texto[i] === "a" ||
-            texto[i] === "e" ||
-            texto[i] === "i" ||
-            texto[i] === "o" ||
-            texto[i] === "u"
-        ) {
+        if (vogais.includes(texto[i])) {
             quantVogais++;
         }
     }
     return quantVogais;
-
 }
-
-const totalVogais = contarVogais("Paralelepipedo");
+const totalVogais = contarVogais("Dízimo, espátula, canção");
 console.log(`A quantidade de vogais é: ${totalVogais}`);
